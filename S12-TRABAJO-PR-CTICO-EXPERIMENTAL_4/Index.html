@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor y Analizador de Texto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 EDITOR Y ANALIZADOR DE TEXTO</h1>
+        </div>
+
+        <div class="ejercicios-lista">
+            <h3>Ejercicios a realizar:</h3>
+            <ol>
+                <li>Contar palabras</li>
+                <li>Contar signos de puntuación</li>
+                <li>Contar vocales</li>
+                <li>Contar consonantes</li>
+                <li>Contar dígitos</li>
+                <li>Palabras con mayúscula inicial</li>
+                <li>Palabras con minúscula inicial</li>
+                <li>Contar párrafos</li>
+                <li>Invertir texto</li>
+                <li>Contar todos los caracteres</li>
+                <li>Buscar palabra</li>
+                <li>Contar carácter específico</li>
+                <li>Caracteres en posiciones pares</li>
+                <li>Caracteres en posiciones impares</li>
+                <li>Añadir texto al inicio/final</li>
+            </ol>
+        </div>
+
+        <div class="content">
+            <div class="textarea-container">
+                <label>Escribe tu texto aquí:</label>
+                <textarea id="textoEntrada" placeholder="Escribe o pega tu texto aquí..."></textarea>
+            </div>
+
+            <div class="inputs-container">
+                <div class="input-group">
+                    <label>Palabra a buscar:</label>
+                    <input type="text" id="palabraBuscar" placeholder="Ej: programar">
+                </div>
+                <div class="input-group">
+                    <label>Carácter a contar:</label>
+                    <input type="text" id="caracterContar" maxlength="1" placeholder="Ej: o">
+                </div>
+                <div class="input-group">
+                    <label>Texto a añadir:</label>
+                    <input type="text" id="textoAnadir" placeholder="Ej: Hoy">
+                </div>
+            </div>
+
+            <button class="btn-analizar" onclick="analizador.analizarTodo()">🔍 ANALIZAR TODO</button>
+
+            <div id="resultadosContainer" class="resultados oculto">
+                <h2>📊 RESULTADOS</h2>
+                <div id="resultados"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
